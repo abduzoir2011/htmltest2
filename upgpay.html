@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="container px-20 mx-auto">
+        <nav
+            class="flex items-center justify-between sticky top-0 z-50 backdrop-blur-sm border-b border-gray-300 py-4">
+            <a href="upgmain.html">
+                <img class="w-42" src="upg.png" alt="">
+            </a>
+            <form class="flex border border-gray-300 rounded-lg p-2" action="">
+                <input class="outline-none w-96" type="text" placeholder="Search for accesories...">
+                <button><span class="text-gray-300"><i class="fa-solid fa-search"></i></span></i></button>
+            </form>
+            <div class="flex items-center gap-10">
+                <div>
+                    <a class="items-center flex flex-col" href="upgpay.html">
+                        <span class="text-xl"><i class="fa-solid fa-wallet"></i></span>
+                        <h1>UZS/USD</h1>
+                    </a>
+                </div>
+                <div>
+                    <a class="items-center flex flex-col" href="upgcontact.html">
+                        <span class="text-xl"><i class="fa-solid fa-headset"></i></span>
+                        <h1>Contact</h1>
+                    </a>
+                </div>
+                <button class="flex flex-col items-center gap-1" id="dark-btn">
+                    <span id="sun" class="hidden white text-xl"><i class="fa-solid fa-sun"></i></span>
+                    <span id="moon" class=""><i class="fa-solid fa-moon"></i></span>
+                    <h1>Theme</h1>
+                </button>
+            </div>
+        </nav>
+        <header>
+            <ul class="flex items-center gap-10 mt-5">
+                <li class="text-xl"><a href="upgmain.html">Home</a></li>
+                <li class="text-xl"><a href="upgnews.html">News</a></li>
+                <li class="text-xl"><a href="upgwifi.html">Wi-Fi routers</a></li>
+                <li class="text-xl"><a href="upgbrands.html">Brands</a></li>
+            </ul>
+        </header>
+        <main>
+            <h1 class="text-3xl font-bold mt-10 text-center">Payment Options</h1>
+            <p class="mt-5 text-center">Choose your preferred payment method:</p>
+            <div class="grid grid-cols-2 gap-5 mt-5">
+                <div
+                    class="border border-gray-300 rounded-lg p-5 hover:scale-105 hover:bg-gray-100 transition duration-300">
+                    <h2 class="text-xl font-semibold">Credit/Debit Card</h2>
+                    <p class="mt-2">Pay securely using your credit or debit card.</p>
+                </div>
+                <div
+                    class="border border-gray-300 rounded-lg p-5 hover:scale-105 hover:bg-gray-100 transition duration-300">
+                    <a href="https://click.uz/ru">
+                        <h2 class="text-xl font-semibold"><span class="text-blue-600 font-extrabold"><i
+                                    class="fa-regular fa-circle"></i></span>Click</h2>
+                        <p class="mt-2">Use your Click account for a quick and easy payment.</p>
+                    </a>
+                </div>
+                <div
+                    class="border border-gray-300 rounded-lg p-5 hover:scale-105 hover:bg-gray-100 transition duration-300">
+                    <a href="https://payme.uz/">
+                        <h2 class="text-xl font-semibold"><span class="text-white rounded-lg bg-blue-500 p-1">PayMe</span></h2>
+                        <p class="mt-2">Use your PayMe account for a quick and easy payment.</p>
+                    </a>
+                </div>
+                <div
+                    class="border border-gray-300 rounded-lg p-5 hover:scale-105 hover:bg-gray-100 transition duration-300">
+                    <a href="">
+                        <h2 class="text-xl font-semibold"><span class="bg-violet-600 text-white p-1 rounded-lg">Uzum Bank</span></h2>
+                        <p class="mt-2">Use your Uzum Bank account for a quick and easy payment.</p>
+                    </a>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="darkmode.js"></script>
+</body>
+
+</html>

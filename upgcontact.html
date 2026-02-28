@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="container mx-auto px-20">
+        <nav
+            class="flex items-center justify-between sticky top-0 z-50 backdrop-blur-sm border-b border-gray-300 py-4">
+            <a href="upgmain.html">
+                <img class="w-42" src="upg.png" alt="">
+            </a>
+            <form class="flex border border-gray-300 rounded-lg p-2" action="">
+                <input class="outline-none w-96" type="text" placeholder="Search for accesories...">
+                <button><span class="text-gray-300"><i class="fa-solid fa-search"></i></span></i></button>
+            </form>
+            <div class="flex items-center gap-10">
+                <div>
+                    <a class="items-center flex flex-col" href="upgpay.html">
+                        <span class="text-xl"><i class="fa-solid fa-wallet"></i></span>
+                        <h1>UZS/USD</h1>
+                    </a>
+                </div>
+                <div>
+                    <a class="items-center flex flex-col" href="upgcontact.html">
+                        <span class="text-xl"><i class="fa-solid fa-headset"></i></span>
+                        <h1>Contact</h1>
+                    </a>
+                </div>
+                <button class="flex flex-col items-center gap-1" id="dark-btn">
+                    <span id="sun" class="hidden white text-xl"><i class="fa-solid fa-sun"></i></span>
+                    <span id="moon" class=""><i class="fa-solid fa-moon"></i></span>
+                    <h1>Theme</h1>
+                </button>
+            </div>
+        </nav>
+        <header>
+            <ul class="flex items-center gap-10 mt-5">
+                <li class="text-xl"><a href="upgmain.html">Home</a></li>
+                <li class="text-xl"><a href="upgnews.html">News</a></li>
+                <li class="text-xl"><a href="upgwifi.html">Wi-Fi
+                        routers</a></li>
+                <li class="text-xl"><a
+                        href="upgbrands.html">Brands</a></li>
+            </ul>
+        </header>
+        <h1 class="text-3xl font-bold mb-6 mt-10 text-center">Contact Us</h1>
+        <form class="max-w-lg mx-auto p-8 rounded-lg shadow-md">
+            <div class="mb-4">
+                <label for="name" class="block font-bold mb-2">Name</label>
+                <input type="text" id="name" name="name"
+                    class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring focus:ring-blue-200">
+            </div>
+            <div class="mb-4">
+                <label for="email" class="block font-bold mb-2">Email</label>
+                <input type="email" id="email" name="email"
+                    class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring focus:ring-blue-200">
+            </div>
+            <div class="mb-4">
+                <label for="message" class="block font-bold mb-2">Message</label>
+                <textarea id="message" name="message"
+                    class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring focus:ring-blue-200"></textarea>
+            </div>
+            <button id="submit" type="submit"
+                class="bg-blue-500 text-white px-4 py-2 rounded-md hover:bg-blue-600 transition duration-300">Submit</button>
+        </form>
+        <script src="darkmode.js"></script>
+        <script src="submit.js"></script>
+    </div>
+</body>
+
+</html>

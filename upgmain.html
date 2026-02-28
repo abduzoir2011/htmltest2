@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <title>Document</title>
+</head>
+<script src="https://unpkg.com/flowbite@latest/dist/flowbite.min.js"></script>
+
+<body class="overflow-x-hidden">
+    <div class="container px-20 mx-auto mt-5">
+        <nav class="flex items-center justify-between sticky top-0 z-50 backdrop-blur-sm border-b border-gray-300 py-4">
+            <a href="upgmain.html">
+                <img class="w-42" src="upg.png" alt="">
+            </a>
+            <form class="flex border border-gray-300 rounded-lg p-2" action="">
+                <input class="outline-none w-96" type="text" placeholder="Search for accesories...">
+                <button><span class="text-gray-300"><i class="fa-solid fa-search"></i></span></i></button>
+            </form>
+            <div class="flex items-center gap-10">
+                <div>
+                    <a class="items-center flex flex-col" href="upgpay.html">
+                        <span class="text-xl"><i class="fa-solid fa-wallet"></i></span>
+                        <h1>UZS/USD</h1>
+                    </a>
+                </div>
+                <div>
+                    <a class="items-center flex flex-col" href="upgcontact.html">
+                        <span class="text-xl"><i class="fa-solid fa-headset"></i></span>
+                        <h1>Contact</h1>
+                    </a>
+                </div>
+                <button class="flex flex-col items-center gap-1" id="dark-btn">
+                    <span id="sun" class="hidden white text-xl"><i class="fa-solid fa-sun"></i></span>
+                    <span id="moon" class=""><i class="fa-solid fa-moon"></i></span>
+                    <h1>Theme</h1>
+                </button>
+            </div>
+        </nav>
+        <header>
+            <ul class="flex items-center gap-10 mt-5">
+                <li class="text-xl border text-white px-4 py-2 bg-pink-400 rounded-md"><a href="upgmain.html">Home</a>
+                </li>
+                <li class="text-xl"><a href="upgnews.html">News</a></li>
+                <li class="text-xl"><a href="upgwifi.html">Wi-Fi routers</a></li>
+                <li class="text-xl"><a href="upgbrands.html">Brands</a></li>
+            </ul>
+
+
+            <div id="gallery" class="relative w-full" data-carousel="slide">
+                <!-- Carousel wrapper -->
+                <div class="relative h-96 mt-10 overflow-hidden rounded-lg md:h-96">
+                    <!-- Item 1 -->
+                    <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                        <img src="https://files.ox-sys.com/cache/original/image/df/b9/99/dfb9991e6cbcb46c586cb2e49e8d835039b928f110b9bdbd409fb331d92271ec.png"
+                            class="absolute block max-w-full h-auto -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                            alt="">
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="hidden duration-700 ease-in-out" data-carousel-item="active">
+                        <img src="https://files.ox-sys.com/cache/original/image/29/52/1b/29521bb371234180d363d3cfa6b700cdc0a378e42f26d4fb8cede67b03a179e6.png"
+                            class="absolute block max-w-full h-auto -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                            alt="">
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                        <img src="https://files.ox-sys.com/cache/original/image/c4/15/ea/c415ea29c0a4e26605bab4927265b47424aa399d2bfefa55e7f95771bd60bde1.png"
+                            class="absolute block max-w-full h-auto -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                            alt="">
+                    </div>
+                    <!-- Item 4 -->
+                    <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                        <img src="https://files.ox-sys.com/cache/original/image/49/88/cb/4988cbe167770c59cf236fd1da634dabc3524e33aaffde031bb87e496b154e08.png"
+                            class="absolute block max-w-full h-auto -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                            alt="">
+                    </div>
+                    <!-- Item 5 -->
+                    <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                        <img src="https://files.ox-sys.com/cache/original/image/88/e1/39/88e1395552993a636e53e8fb324870caee94ca9600a9f829db91167074162697.png"
+                            class="absolute block max-w-full h-auto -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                            alt="">
+                    </div>
+                </div>
+                <!-- Slider controls -->
+                <button type="button"
+                    class="absolute top-0 start-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
+                    data-carousel-prev>
+                    <span
+                        class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                        <svg class="w-5 h-5 text-white rtl:rotate-180" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="m15 19-7-7 7-7" />
+                        </svg>
+                        <span class="sr-only">Previous</span>
+                    </span>
+                </button>
+                <button type="button"
+                    class="absolute top-0 end-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
+                    data-carousel-next>
+                    <span
+                        class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                        <svg class="w-5 h-5 text-white rtl:rotate-180" aria-hidden="true"
+                            xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="m9 5 7 7-7 7" />
+                        </svg>
+                        <span class="sr-only">Next</span>
+                    </span>
+                </button>
+            </div>
+        </header>
+        <main class="mt-10">
+            <h1 class="text-5xl font-bold font-serif">News</h1>
+            <div class="grid grid-cols-4 gap-10 mt-5">
+                <div data-aos="fade-up">
+                    <a href="1.html">
+                        <div class="border border-gray-300 rounded-md p-4 hover:scale-105 hover:bg-gray-100 transition duration-300"
+                            id="hover">
+                            <img src="https://files.ox-sys.com/cache/500x_/image/7b/13/cd/7b13cd7fc4988f56b7531807d1f2bf087acb5d744549817b14d577c1cb4697e7.webp"
+                                alt="">
+                            <div>
+                                <h1 class="mb-4">2E Gaming R2723BV 27"165Hz VA <br> (Curved)</h1>
+                                <div class="text-gray-300 mb-4">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <h1>Price:</h1>
+                                <h1 class="text-pink-500 text-2xl font-mono">2 021 000 UZS</h1>
+                                <button
+                                    class="w-full py-2 mt-4 text-sm font-semibold text-white bg-pink-500 rounded-md">To
+                                    Cart</button>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div data-aos="fade-up">
+                    <a href="2.html">
+                        <div class="border border-gray-300 rounded-md p-4 hover:scale-105 hover:bg-gray-100 transition duration-300"
+                            id="hover">
+                            <img src="https://files.ox-sys.com/cache/500x_/image/51/64/67/516467ef229a24641915af279c73170a1785fbb9de87c4647d73c5c3aff54348.webp"
+                                alt="">
+                            <div>
+                                <h1 class="mb-4">Asus GAMING V16 V3607VM-RP005 <br> Korean Layout</h1>
+                                <div class="text-gray-300 mb-4">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <h1>Price:</h1>
+                                <h1 class="text-pink-500 text-2xl font-mono">13 310 000 UZS</h1>
+                                <button
+                                    class="w-full py-2 mt-4 text-sm font-semibold text-white bg-pink-500 rounded-md">To
+                                    Cart</button>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div data-aos="fade-up">
+                    <a href="3.html">
+                        <div class="border border-gray-300 rounded-md p-4 hover:scale-105 hover:bg-gray-100 transition duration-300"
+                            id="hover">
+                            <img src="https://files.ox-sys.com/cache/500x_/image/bd/21/e0/bd21e0835c47663d650af82b46307721705df5a59eaa298198276b05db5ce1b8.webp"
+                                alt="">
+                            <div>
+                                <h1 class="mb-4">Brateck LDT69-C022 <br> Black</h1>
+                                <div class="text-gray-300 mb-4">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <h1>Price:</h1>
+                                <h1 class="text-pink-500 text-2xl font-mono">1 089 000 UZS</h1>
+                                <button
+                                    class="w-full py-2 mt-4 text-sm font-semibold text-white bg-pink-500 rounded-md">To
+                                    Cart</button>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div data-aos="fade-up">
+                    <a href="4.html">
+                        <div class="border border-gray-300 rounded-md p-4 hover:scale-105 hover:bg-gray-100 transition duration-300"
+                            id="hover">
+                            <img src="https://files.ox-sys.com/cache/500x_/image/87/a1/cb/87a1cb93ee5eea5438ad974985e583c450d0b8ac409177003f026c8e71e61dbd.webp"
+                                alt="">
+                            <div>
+                                <h1 class="mb-4">Dark Project ALU87 <br> Daylight</h1>
+                                <div class="text-gray-300 mb-4">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <h1>Price:</h1>
+                                <h1 class="text-pink-500 text-2xl font-mono">1 089 000 UZS</h1>
+                                <button
+                                    class="w-full py-2 mt-4 text-sm font-semibold text-white bg-pink-500 rounded-md">To
+                                    Cart</button>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div data-aos="fade-up">
+                    <div class="border border-gray-300 rounded-md p-4 hover:scale-105 hover:bg-gray-100 transition duration-300"
+                        id="hover">
+                        <img src="https://files.ox-sys.com/cache/500x_/image/a2/a5/3a/a2a53a84ee72294f558f6a472b2e00c6645dda9f76614757611e77051c0ee868.webp"
+                            alt="">
+                        <div>
+                            <h1 class="mb-4">Dark Project KD68 Sunrise</h1>
+                            <div class="text-gray-300 mb-4">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <h1 class="text-lg font-semibold">Price:</h1>
+                            <h1 class="text-pink-500 text-2xl font-mono">1 210 000 UZS</h1>
+                            <button class="w-full py-2 mt-4 text-sm font-semibold text-white bg-pink-500 rounded-md">To
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="fade-up">
+                    <div class="border border-gray-300 rounded-md p-4 hover:scale-105 hover:bg-gray-100 transition duration-300"
+                        id="hover">
+                        <img src="https://files.ox-sys.com/cache/500x_/image/7b/13/cd/7b13cd7fc4988f56b7531807d1f2bf087acb5d744549817b14d577c1cb4697e7.webp"
+                            alt="">
+                        <div>
+                            <h1 class="mb-4">2E Gaming R2723BV 27"165Hz VA <br> (Curved)</h1>
+                            <div class="text-gray-300 mb-4">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <h1>Price:</h1>
+                            <h1 class="text-pink-500 text-2xl font-mono">2 021 000 UZS</h1>
+                            <button class="w-full py-2 mt-4 text-sm font-semibold text-white bg-pink-500 rounded-md">To
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="fade-up">
+                    <div class="border border-gray-300 rounded-md p-4 hover:scale-105 hover:bg-gray-100 transition duration-300"
+                        id="hover">
+                        <img src="https://files.ox-sys.com/cache/500x_/image/51/64/67/516467ef229a24641915af279c73170a1785fbb9de87c4647d73c5c3aff54348.webp"
+                            alt="">
+                        <div>
+                            <h1 class="mb-4">Asus GAMING V16 V3607VM-RP005 <br> Korean Layout</h1>
+                            <div class="text-gray-300 mb-4">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <h1>Price:</h1>
+                            <h1 class="text-pink-500 text-2xl font-mono">13 310 000 UZS</h1>
+                            <button class="w-full py-2 mt-4 text-sm font-semibold text-white bg-pink-500 rounded-md">To
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="fade-up">
+                    <div class="border border-gray-300 rounded-md p-4 hover:scale-105 hover:bg-gray-100 transition duration-300"
+                        id="hover">
+                        <img src="https://files.ox-sys.com/cache/500x_/image/bd/21/e0/bd21e0835c47663d650af82b46307721705df5a59eaa298198276b05db5ce1b8.webp"
+                            alt="">
+                        <div>
+                            <h1 class="mb-4">Brateck LDT69-C022 <br> Black</h1>
+                            <div class="text-gray-300 mb-4">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <h1>Price:</h1>
+                            <h1 class="text-pink-500 text-2xl font-mono">1 089 000 UZS</h1>
+                            <button class="w-full py-2 mt-4 text-sm font-semibold text-white bg-pink-500 rounded-md">To
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <main class="mt-10">
+            <h1 class="text-5xl font-bold font-serif">Best sellers</h1>
+            <div class="grid grid-cols-4 gap-10 mt-5">
+                <div data-aos="fade-up">
+                    <div class="border border-gray-300 rounded-md p-4 hover:scale-105 hover:bg-gray-100 transition duration-300"
+                        id="hover">
+                        <img src="https://files.ox-sys.com/cache/500x_/image/c1/22/f1/c122f1c9533cd5f268f51782373f8c7f540b92856c68bfd811756bd5063db6a3.webp"
+                            alt="">
+                        <div>
+                            <h1 class="mb-4">Dark Project ALU87 <br> Daylight</h1>
+                            <div class="text-gray-300 mb-4">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <h1>Price:</h1>
+                            <h1 class="text-pink-500 text-2xl font-mono">1 089 000 UZS</h1>
+                            <button class="w-full py-2 mt-4 text-sm font-semibold text-white bg-pink-500 rounded-md">To
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="fade-up">
+                    <div class="border border-gray-300 rounded-md p-4 hover:scale-105 hover:bg-gray-100 transition duration-300"
+                        id="hover">
+                        <img src="https://files.ox-sys.com/cache/500x_/image/84/67/7d/84677d0aeec36c8c4100144e5a86e2aacb93ef707a50cd1a564098003a40258a.webp"
+                            alt="">
+                        <div>
+                            <h1 class="mb-4">Dark Project KD68 <br> Sunrise</h1>
+                            <div class="text-gray-300 mb-4">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <h1 class="text-lg font-semibold">Price:</h1>
+                            <h1 class="text-pink-500 text-2xl font-mono">1 210 000 UZS</h1>
+                            <button class="w-full py-2 mt-4 text-sm font-semibold text-white bg-pink-500 rounded-md">To
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="fade-up">
+                    <div class="border border-gray-300 rounded-md p-4 hover:scale-105 hover:bg-gray-100 transition duration-300"
+                        id="hover">
+                        <img src="https://files.ox-sys.com/cache/500x_/image/af/bf/c8/afbfc846da3e5246b207dc74ad17821b4994512657b61773deb875d626a20f21.webp"
+                            alt="">
+                        <div>
+                            <h1 class="mb-4">2E Gaming R2723BV 27"165Hz VA <br> (Curved)</h1>
+                            <div class="text-gray-300 mb-4">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <h1>Price:</h1>
+                            <h1 class="text-pink-500 text-2xl font-mono">2 021 000 UZS</h1>
+                            <button class="w-full py-2 mt-4 text-sm font-semibold text-white bg-pink-500 rounded-md">To
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="fade-up">
+                    <div class="border border-gray-300 rounded-md p-4 hover:scale-105 hover:bg-gray-100 transition duration-300"
+                        id="hover">
+                        <img src="https://files.ox-sys.com/cache/500x_/image/8c/e0/0e/8ce00e6ff73b5f0646cf41eaafb537bd6d1ad6e86dce244cbdb83790e3a8f41b.webp"
+                            alt="">
+                        <div>
+                            <h1 class="mb-4">Asus GAMING V16 V3607VM-RP005 <br> Korean Layout</h1>
+                            <div class="text-gray-300 mb-4">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <h1>Price:</h1>
+                            <h1 class="text-pink-500 text-2xl font-mono">13 310 000 UZS</h1>
+                            <button class="w-full py-2 mt-4 text-sm font-semibold text-white bg-pink-500 rounded-md">To
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="fade-up">
+                    <div class="border border-gray-300 rounded-md p-4 hover:scale-105 hover:bg-gray-100 transition duration-300"
+                        id="hover">
+                        <img src="https://files.ox-sys.com/cache/500x_/image/bd/cc/bc/bdccbc166db15365beb85910194e58aaa91bc1e346fb37e60ade04d754eaa0e6.webp"
+                            alt="">
+                        <div>
+                            <h1 class="mb-4">Dark Project ALU87 <br> Daylight</h1>
+                            <div class="text-gray-300 mb-4">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <h1>Price:</h1>
+                            <h1 class="text-pink-500 text-2xl font-mono">1 089 000 UZS</h1>
+                            <button class="w-full py-2 mt-4 text-sm font-semibold text-white bg-pink-500 rounded-md">To
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="fade-up">
+                    <div class="border border-gray-300 rounded-md p-4 hover:scale-105 hover:bg-gray-100 transition duration-300"
+                        id="hover">
+                        <img src="https://files.ox-sys.com/cache/500x_/image/7e/24/09/7e2409f85525bd670ee75336da9937573784ee534ec42ed8c9528a425d3b581c.webp"
+                            alt="">
+                        <div>
+                            <h1 class="mb-4">Dark Project KD68 <br> Sunrise</h1>
+                            <div class="text-gray-300 mb-4">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <h1 class="text-lg font-semibold">Price:</h1>
+                            <h1 class="text-pink-500 text-2xl font-mono">1 210 000 UZS</h1>
+                            <button class="w-full py-2 mt-4 text-sm font-semibold text-white bg-pink-500 rounded-md">To
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="fade-up">
+                    <div class="border border-gray-300 rounded-md p-4 hover:scale-105 hover:bg-gray-100 transition duration-300"
+                        id="hover">
+                        <img src="https://files.ox-sys.com/cache/500x_/image/a7/f4/83/a7f4833f468d6cc909eebffbb08946766bb56743e77b842376aced2b1fd7b901.webp"
+                            alt="">
+                        <div>
+                            <h1 class="mb-4">2E Gaming R2723BV 27"165Hz VA <br> (Curved)</h1>
+                            <div class="text-gray-300 mb-4">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <h1>Price:</h1>
+                            <h1 class="text-pink-500 text-2xl font-mono">2 021 000 UZS</h1>
+                            <button class="w-full py-2 mt-4 text-sm font-semibold text-white bg-pink-500 rounded-md">To
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="fade-up">
+                    <div class="border border-gray-300 rounded-md p-4 hover:scale-105 hover:bg-gray-100 transition duration-300"
+                        id="hover">
+                        <img src="https://files.ox-sys.com/cache/500x_/image/93/08/d9/9308d9db7096c8031b4adc5aa90516f9f980d09453d6aad3cf41b53bcaf8f6a0.webp"
+                            alt="">
+                        <div>
+                            <h1 class="mb-4">Asus GAMING V16 V3607VM-RP005 <br> Korean Layout</h1>
+                            <div class="text-gray-300 mb-4">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <h1>Price:</h1>
+                            <h1 class="text-pink-500 text-2xl font-mono">13 310 000 UZS</h1>
+                            <button class="w-full py-2 mt-4 text-sm font-semibold text-white bg-pink-500 rounded-md">To
+                                Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <main class="flex justify-between items-center gap-4 mt-20">
+            <img data-aos="fade-right"
+                src="https://files.ox-sys.com/cache/original/image/36/94/94/3694947a86fda51618fea2564bd2a93232511cd2b749880349a06870cdf80e87.jpg"
+                alt="">
+            <div data-aos="fade-left">
+                <h1 class="mb-10 text-5xl">About company</h1>
+                <p>
+                    С 2009 года мы продаем компьютерную технику в Узбекистане. Мы - официальные партнеры многих
+                    международных
+                    компаний, что гарантирует качество нашей продукции. <br> <br> Наши опытные сотрудники всегда готовы
+                    помочь с
+                    выбором техники. В нашем шоуруме представлен широкий ассортимент товаров. <br> <br> Мы предлагаем
+                    доставку по всей
+                    республике и поддерживаем все виды оплаты для вашего удобства.
+                </p>
+            </div>
+        </main>
+        <main class="mt-20 mb-20">
+            <h1 class="text-4xl font-semibold font-serif mb-5">Support</h1>
+            <div class="grid grid-cols-3 gap-5">
+                <div data-aos="fade-left"
+                    class="border border-gray-300 rounded-md p-4 mt-4 text-center hover:bg-gray-200">
+                    <span class="text-6xl text-pink-400 mb-4"><i class="fa-regular fa-dollar-sign"></i></span>
+                    <h1 class="text-xl text-gray-400 my-5">Payment methods</h1>
+                    <h1 class="text-xl text-gray-400 mb-5">Everything about the payments</h1>
+                    <span class="text-gray-400"><i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+                <div data-aos="fade-up"
+                    class="border border-gray-300 rounded-md p-4 mt-4 text-center hover:bg-gray-200">
+                    <span class="text-6xl text-pink-400 mb-4"><i class="fa-regular fa-circle-question"></i></span>
+                    <h1 class="text-xl text-gray-400 my-5">Payment methods</h1>
+                    <h1 class="text-xl text-gray-400 mb-5">Everything about the payments</h1>
+                    <span class="text-gray-400"><i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+                <div data-aos="fade-right"
+                    class="border border-gray-300 rounded-md p-4 mt-4 text-center hover:bg-gray-200">
+                    <span class="text-6xl text-pink-400 mb-4"><i class="fa-solid fa-box"></i></span>
+                    <h1 class="text-xl text-gray-400 my-5">Payment methods</h1>
+                    <h1 class="text-xl text-gray-400 mb-5">Everything about the payments</h1>
+                    <span class="text-gray-400"><i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+            </div>
+        </main>
+    </div>
+    <footer id="footer" class="bg-gray-100 py-10 mt-20">
+        <div class="container px-20 mx-auto flex justify-between">
+            <div>
+                <img src="upg.png" alt="">
+            </div>
+            <div>
+                <h1 class="font-semibold text-xl mb-1">Company</h1>
+                <h1 class="mt-2">Contact</h1>
+                <h1 class="mt-2">About us</h1>
+                <h1 class="mt-2">Why us?</h1>
+                <h1 class="mt-2">Public offer</h1>
+            </div>
+            <div>
+                <h1 class="font-semibold text-xl mb-1">Services</h1>
+                <h1 class="mt-2">Upgrade</h1>
+            </div>
+            <div>
+                <h1 class="font-semibold text-xl mb-1">Support</h1>
+                <h1 class="mt-2">FAQ</h1>
+                <h1 class="mt-2">Payment method</h1>
+                <h1 class="mt-2">Delivery</h1>
+            </div>
+            <div>
+                <h1 class="font-semibold text-xl mb-1">Projects</h1>
+                <h1 class="mt-2">Blogers</h1>
+                <h1 class="mt-2">Game clubs</h1>
+                <h1 class="mt-2">Cybersport</h1>
+            </div>
+        </div>
+        <div class="container px-20 mx-auto mt-10">
+            <span>
+                <hr class="text-pink-500 mb-10">
+            </span>
+            <div class="flex gap-50 items-center justify-center">
+                <div class="flex items-center">
+                    <span class="text-3xl text-pink-500"><a
+                            href="https://www.instagram.com/upguz?igsh=MWlyZzN6NGMwbG9jYQ%3D%3D"><i
+                                class="fa-brands fa-instagram"></i></a></span>
+                    <h1>Instagram</h1>
+                </div>
+                <div class="flex items-center">
+                    <span class="text-3xl text-red-600"><a href="https://www.youtube.com/@UPGuz"><i
+                                class="fa-brands fa-youtube"></i></a></span>
+                    <h1>YouTube</h1>
+                </div>
+                <div class="flex items-center">
+                    <span class="text-3xl text-blue-500"><a href="https://t.me/UPGuz"><i
+                                class="fa-brands fa-telegram"></i></a></span>
+                    <h1>Telegram</h1>
+                </div>
+                <div class="flex items-center">
+                    <span class="text-3xl text-black"><a href="https://www.tiktok.com/@upguz?_t=8nsUxwDw7tQ&_r=1"><i
+                                class="fa-brands fa-tiktok"></i></a></span>
+                    <h1>Tik Tok</h1>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+    <script src="darkmode.js"></script>
+</body>
+
+</html>
